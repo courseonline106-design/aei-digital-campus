@@ -1,0 +1,53 @@
+```
+# Dependencies
+vendor/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+*.out
+
+# PHP specific
+*.php~
+phpunit.xml~
+
+# Database
+*.sql.bak
+*.dump
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.phpunit.result.cache
+```
